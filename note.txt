@@ -1,0 +1,7 @@
+django serializers:
+-----------------------
+
+-used for serialization and deserializers
+- searializers are classes or django classes defined for converting complex data
+ formate such as query sets, model instance into python native formate for converting in to jason format
+
